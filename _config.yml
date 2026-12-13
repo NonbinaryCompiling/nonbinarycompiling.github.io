@@ -1,0 +1,6 @@
+# Settings for GitHub Pages (Jekyll builds the pages from the Markdown files).
+title: Nonbinary Compiling
+description: Rechtstexte zu den Apps von Nonbinary Compiling
+lang: de-DE
+# Primer is the default GitHub Pages theme: plain, readable, no external fonts.
+theme: jekyll-theme-primer
