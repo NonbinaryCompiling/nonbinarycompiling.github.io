@@ -18,11 +18,11 @@ Stand: 13. Dezember 2026
 Ritsch ist eine digitale Einwegkamera. Deine Fotos bleiben auf deinem Handy. Die App hat kein Konto, keine Werbung und kein Tracking und schickt deine Fotos und Daten an niemanden, auch nicht an uns.
 
 ## 1. Verantwortlicher
-[VORNAME NACHNAME]<br>
-[STRASSE HAUSNUMMER]<br>
-[PLZ ORT]<br>
+Elias Hueber<br>
+Jahnstraße 14<br>
+91180 Heideck<br>
 Deutschland<br>
-E-Mail: [E-MAIL-ADRESSE]
+E-Mail: nonbinarycompiling@gmail.com
 
 Weitere Angaben findest du im [Impressum](../../impressum/).
 

@@ -11,15 +11,15 @@ permalink: /impressum/
 # Impressum
 
 ## Angaben gemäß § 5 DDG
-[VORNAME NACHNAME]<br>
-[STRASSE HAUSNUMMER]<br>
-[PLZ ORT]<br>
+Elias Hueber<br>
+Jahnstraße 14<br>
+91180 Heideck<br>
 Deutschland
 
 Entwicklername im Google Play Store: Nonbinary Compiling
 
 ## Kontakt
-E-Mail: [E-MAIL-ADRESSE]<br>
-Telefon: [TELEFONNUMMER]
+E-Mail: nonbinarycompiling@gmail.com<br>
+Telefon: +49 175 2375177
 
 [Zur Startseite](../)
